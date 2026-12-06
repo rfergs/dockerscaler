@@ -1,3 +1,6 @@
+# Autoscaler: Alertmanager posts high_load / low_down alerts here, and this
+# scales the flask-service Docker Swarm service up by one (to replica_limit) or back to 1.
+# (Comment added from Claude Code on 2026-12-06 to confirm push access.)
 from curses import flash
 from glob import glob
 from flask import Flask, json
